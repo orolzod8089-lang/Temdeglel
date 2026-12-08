@@ -11,7 +11,7 @@ namespace Temdeglel
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            // доод мөрийг гаргах
+            /// доод мөрийг гаргах
             statusStrip1.Parent = this;
             statusStrip1.Dock = DockStyle.Bottom;
             statusStrip1.Visible = true;
@@ -19,7 +19,7 @@ namespace Temdeglel
             tabControl1.Dock = DockStyle.Fill;
             tabControl1.BringToFront();
 
-            // табуудыг үүсгэх
+            /// табуудыг үүсгэх
             tabControl1.TabPages.Clear();
             NewTab();
             NewTab();
